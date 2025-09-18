@@ -1,0 +1,60 @@
+# 👉 Playwright test output
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+
+# Ignore contents of specific directories but track the directories themselves
+# by allowing a .gitkeep file.
+storage/*
+!storage/.gitkeep
+reports/*
+!reports/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+
+# 👉 Screenshots and videos
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webm
+
+# 👉 Log files
+debug.log
+*.log
+
+# 👉 VS Code settings (optional, team-dependent)
+.vscode/
+
+# 👉 OS-specific files
+.DS_Store
+Thumbs.db
+
+# 👉 Node.js dependencies
+node_modules/
+
+# 👉 Environment files (if using dotenv)
+.env
+.env.*
+
+# 👉 Build output (if compiled)
+dist/
+build/
+out/
+
+# 👉 TypeScript cache
+*.tsbuildinfo
+
+# 👉 Coverage reports (if using nyc, istanbul, etc.)
+coverage/
+
+# 👉 Misc
+*.zip
+*.tgz
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/

@@ -1,0 +1,28 @@
+{
+  "name": "playwrightframework",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright End-to-End Automation Framework with TypeScript and Allure Reporting.",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @Web",
+    "APITests": "npx playwright test --grep @API",
+    "allure:report": "allure generate ./reports/allure-results --clean -o ./reports/allure-report && allure open ./reports/allure-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "automation",
+    "allure",
+    "testing"
+  ],
+  "author": "Suvradatta Jena",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "allure-playwright": "^3.4.1"
+  }
+}
