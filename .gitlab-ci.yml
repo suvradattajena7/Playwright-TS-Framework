@@ -28,7 +28,7 @@ test:
     # Ensure browsers are present right before testing
     - npx playwright install --with-deps
     # Run same command as local regression
-    - npm run regression -- ui/SpacialLocator.spec.js --project=chromium --reporter=dot,allure-playwright
+    - npm run regression -- ui/SpacialLocator.spec.ts --project=chromium --reporter=dot,allure-playwright
   artifacts:
     when: always
     paths:
